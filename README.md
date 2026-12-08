@@ -145,7 +145,7 @@ A multi-business AI agent that chats with customers across Meta platforms (Whats
 
 I help businesses automate customer replies, lead follow-up, and social media publishing.
 
-📩 **Email:** samemqdad@gmail.com &nbsp;·&nbsp; 🌐 **Website:** [samideveloper.com](https://samideveloper.com)
+📩 **Email:** info@samideveloper.com &nbsp;·&nbsp; 🌐 **Website:** [samideveloper.com](https://samideveloper.com)
 
 <div align="center">
 

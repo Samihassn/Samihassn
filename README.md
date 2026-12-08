@@ -10,7 +10,7 @@ I build AI agents and automation systems that answer customers, publish content,
 
 [![Website](https://img.shields.io/badge/Website-samideveloper.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samideveloper.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sami%20Meqdad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sami-meqdad-35154324a)
-[![Email](https://img.shields.io/badge/Email-samemqdad%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:samemqdad@gmail.com)
+[![Email](https://img.shields.io/badge/Email-samemqdad%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@samideveloper.com)
 
 </div>
 

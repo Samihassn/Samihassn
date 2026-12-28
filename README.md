@@ -1,16 +1,16 @@
 <div align="center">
 
-# Hi, I'm Sami Meqdad 👋
+# Hi, I'm Sami Meqdad (سامي مقداد) 👋
 
 ### AI Automation Engineer · n8n · AI Agents · Web Developer
 
 I build AI agents and automation systems that answer customers, publish content, and run business tasks automatically.
 
-📍 Gaza, Palestine &nbsp;·&nbsp; 🌐 [samideveloper.com](https://samideveloper.com)
+📍 Gaza, Palestine &nbsp;·&nbsp; 🌐 [samideveloper.com](https://samideveloper.com) &nbsp;·&nbsp; 👤 [About me](https://samideveloper.com/about)
 
 [![Website](https://img.shields.io/badge/Website-samideveloper.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://samideveloper.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sami%20Meqdad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sami-meqdad-35154324a)
-[![Email](https://img.shields.io/badge/Email-samemqdad%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@samideveloper.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sami%20Meqdad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sami-meqdad)
+[![Email](https://img.shields.io/badge/Email-hello%40samideveloper.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@samideveloper.com)
 
 </div>
 
@@ -145,4 +145,4 @@ A multi-business AI agent that chats with customers across Meta platforms (Whats
 
 I help businesses automate customer replies, lead follow-up, and social media publishing.
 
-📩 **Email:** info@samideveloper.com &nbsp;·&nbsp; 🌐 **Website:** [samideveloper.com](https://samideveloper.com)
+📩 **Email:** hello@samideveloper.com &nbsp;·&nbsp; 🌐 **Website:** [samideveloper.com](https://samideveloper.com)
